@@ -92,7 +92,8 @@ For this plot:
 - X-axis: Output load (pF)
 - Y-axis: Cell rise delay (ns)
 
-![Inverter Delay vs Output Load](images/inv1_delay_vs_load_units.png)
+The image is in the file  
+inv1_delay_vs_load_units.png attached with the folder
 
 ### Observation
 
