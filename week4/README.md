@@ -22,8 +22,8 @@ This project develops a machine learning tool to predict standard cell propagati
 
 | Metric | Result |
 |---|---:|
-| MAE | 0.0948 ps |
-| RMSE | 0.1401 ps |
+| MAE  | 94.8 ps |
+| RMSE | 140.1 ps |
 | MAPE | 62.0715% |
 
 MAPE is affected by delay values close to zero. The test dataset contains 1,455 values with absolute delay below 0.05. Therefore, MAE and RMSE are emphasized.
