@@ -64,7 +64,8 @@ streamlit run week4/app.py
 - MAPE is sensitive to values close to zero.
 
 ### Demo
-Demo video: To be added.
+Demo video: Watch the project demonstration on YouTube.
+https://youtu.be/LbuL-6As2_M?si=ETHeKGNBPmsxjQUt
 
 ### Deployment
-Live application: To be added.
+Live application: https://hvn-codes-gate-delay-predictor-week4app-oxluiq.streamlit.app/
