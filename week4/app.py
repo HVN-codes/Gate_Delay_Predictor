@@ -72,7 +72,7 @@ if st.button("Predict Delay"):
     st.success("Prediction completed!")
 
     st.metric(
-        label="Predicted Delay (dataset units)",
+        label="Predicted Delay (ns)",
         value=f"{prediction:.6f}"
     )
 
